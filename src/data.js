@@ -39,5 +39,5 @@ export const CATS = ['Todas', 'Pulseras', 'Dijes', 'Anillos', 'Collares']
 export const PAY = ['Pago Móvil a tasa euro', 'Zelle', 'Binance (USDT)', 'Efectivo']
 export const HERO = img('hero')
 // Escribe aquí el usuario de Instagram sin @ (ej: 'bellacharms.ve') para que el botón abra el DM directo
-export const IG = ''
+export const IG = 'bellacharms_store'
 export const DM = IG ? `https://ig.me/m/${IG}` : 'https://www.instagram.com/direct/inbox/'
