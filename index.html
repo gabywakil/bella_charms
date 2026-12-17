@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Golden Gifts Accessories · Catálogo</title>
+<meta name="description" content="Joyería estilo Pandora para regalar y regalarte. Pulseras, dijes, anillos y collares. Pide por DM.">
+<meta property="og:title" content="Golden Gifts Accessories · Catálogo">
+<meta property="og:description" content="Pulseras, dijes, anillos y collares estilo Pandora. Arma tu pedido y escríbenos por DM.">
+<meta property="og:image" content="img/portada.webp">
+<meta name="theme-color" content="#FBF6F0">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cr:#FBF6F0;--bl:#F6D3D6;--pk:#F2BFC4;--hp:#E85C8A;--gd:#D9AE3A;--wn:#8E1F3B;--ink:#2A1F22;--mut:#7a6a6e;--line:#eadfd6;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cr);color:var(--ink);font-family:Quicksand,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.serif{font-family:"Playfair Display",Georgia,serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+/* hero */
+.hero{position:relative;min-height:min(78vh,640px);display:grid;place-items:center;text-align:center;overflow:hidden;isolation:isolate}
+.hero__bg{position:absolute;inset:0;z-index:-2;background:url(img/portada.webp) center/cover;transform:scale(1.04)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(251,246,240,.35) 0%,rgba(251,246,240,.72) 55%,var(--cr) 100%)}
+.hero__in{padding:70px 18px 56px;max-width:640px}
+.hero__logo{width:min(380px,82vw);margin:0 auto 10px;filter:drop-shadow(0 6px 18px rgba(42,31,34,.10))}
+.hero__tag{font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;color:var(--wn);font-weight:700;margin-bottom:14px}
+.hero h1{font-size:clamp(1.6rem,5.2vw,2.5rem);font-weight:500;line-height:1.2;margin-bottom:12px}
+.hero h1 em{color:var(--hp)}
+.hero p{color:#4d3f43;font-size:1.02rem;max-width:460px;margin:0 auto 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;transition:transform .15s ease,box-shadow .2s ease,background .2s}
+.btn:active{transform:scale(.97)}
+.btn--pk{background:var(--hp);color:#fff;box-shadow:0 8px 22px rgba(232,92,138,.32)}
+.btn--pk:hover{background:#d94b7a}
+.btn--ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--line)}
+.hero__btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(251,246,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav__in{display:flex;gap:10px;align-items:center;padding:10px 18px;max-width:1120px;margin:0 auto}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.9rem;transition:all .2s}
+.tab[aria-selected=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tab small{opacity:.55;font-weight:600;margin-left:4px}
+.search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:0 14px;height:40px;width:200px;flex-shrink:0}
+.search input{border:0;outline:0;background:none;font:inherit;width:100%;font-size:.9rem}
+@media(max-width:640px){.nav__in{flex-wrap:wrap}.search{width:100%;order:-1}}
+
+/* sections */
+.sec{padding:34px 0 8px;scroll-margin-top:110px}
+.sec__h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
+.sec__h h2{font-size:clamp(1.5rem,4vw,2rem);font-weight:500}
+.sec__h span{color:var(--mut);font-size:.88rem}
+.sec__sub{color:var(--mut);font-size:.92rem;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(42,31,34,.35);display:flex;flex-direction:column;text-align:left;transition:transform .25s ease,box-shadow .25s}
+@media(hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 1px 0 var(--line),0 18px 34px -20px rgba(42,31,34,.45)}}
+.card__img{position:relative;aspect-ratio:1;background:var(--bl)}
+.card__img img{width:100%;height:100%;object-fit:cover}
+.card__b{padding:11px 12px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card__n{font-weight:600;font-size:.92rem;line-height:1.3}
+.card__row{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
+.price{font-family:"Playfair Display",serif;font-weight:600;font-size:1.08rem;color:var(--wn)}
+.add{width:34px;height:34px;border-radius:50%;background:var(--bl);color:var(--wn);display:grid;place-items:center;font-size:1.25rem;font-weight:700;transition:background .2s,transform .15s}
+.add:active{transform:scale(.9)}
+.add.on{background:var(--hp);color:#fff}
+.empty{padding:40px 0;text-align:center;color:var(--mut)}
+
+/* how */
+.how{margin:46px 0 0;background:var(--bl);padding:46px 0}
+.how h2{text-align:center;font-size:clamp(1.6rem,4.4vw,2.2rem);font-weight:500;margin-bottom:24px}
+.steps{display:grid;gap:14px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--cr);border-radius:var(--r);padding:22px 20px}
+.step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--hp);color:#fff;margin-bottom:10px}
+.step h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.2rem;margin-bottom:4px}
+.step p{color:#5a4a4e;font-size:.93rem}
+.how__note{text-align:center;margin-top:22px;font-weight:600;color:var(--wn)}
+footer{text-align:center;padding:36px 18px 120px;color:var(--mut);font-size:.85rem}
+footer img{width:160px;margin:0 auto 10px;opacity:.9}
+
+/* bag bar */
+.bar{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:30;width:min(520px,calc(100% - 24px));background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;display:flex;align-items:center;gap:12px;box-shadow:0 14px 30px rgba(42,31,34,.35);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.bar.show{transform:translate(-50%,0)}
+.bar__t{flex:1;font-size:.9rem;line-height:1.25}
+.bar__t strong{font-family:"Playfair Display",serif;font-size:1.05rem}
+.bar .btn{padding:11px 18px}
+
+/* sheet */
+.ov{position:fixed;inset:0;background:rgba(42,31,34,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.ov.show{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:41;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:var(--cr);border-radius:24px 24px 0 0;transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.9,.3,1)}
+.sheet.show{transform:none}
+@media(min-width:760px){.sheet{left:50%;right:auto;bottom:auto;top:50%;width:min(860px,92vw);border-radius:24px;transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:all .25s}.sheet.show{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}}
+.sheet__x{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.9);font-size:1.3rem;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.pd{display:grid}
+@media(min-width:760px){.pd{grid-template-columns:1fr 1fr}}
+.pd img{width:100%;aspect-ratio:1;object-fit:cover}
+.pd__b{padding:22px 22px 28px;display:flex;flex-direction:column;gap:10px}
+.pd__c{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--hp);font-weight:700}
+.pd h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.7rem;line-height:1.2}
+.pd .price{font-size:1.5rem}
+.pd p{color:#5a4a4e}
+.pd .btn{margin-top:8px}
+.bag{padding:24px 20px 28px}
+.bag h3{font-family:"Playfair Display",serif;font-weight:500;font-size:1.6rem;margin-bottom:4px}
+.bag__hint{color:var(--mut);font-size:.9rem;margin-bottom:16px}
+.li{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.li img{width:56px;height:56px;border-radius:12px;object-fit:cover}
+.li div{flex:1;font-weight:600;font-size:.92rem}
+.li .price{font-size:1rem}
+.li button{font-size:1.2rem;color:var(--mut);padding:6px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:16px 0}
+.tot .price{font-size:1.5rem}
+.bag .btn{width:100%}
+.toast{position:fixed;top:18px;left:50%;transform:translate(-50%,-150%);opacity:0;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:.88rem;z-index:60;transition:transform .3s}
+.toast.show{transform:translate(-50%,0);opacity:1}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero__bg" role="img" aria-label="Dijes y pulseras Golden Gifts"></div>
+  <div class="hero__in">
+    <img class="hero__logo" src="img/logo.png" alt="Golden Gifts Accessories">
+    <div class="hero__tag">Catálogo de Navidad</div>
+    <h1 class="serif">Joyería estilo Pandora para <em>regalar</em> y regalarte</h1>
+    <p>Pulseras, dijes, anillos y collares. Elige tus favoritos, arma tu pedido y escríbenos por DM.</p>
+    <div class="hero__btns">
+      <a class="btn btn--pk" href="#catalogo">Ver catálogo</a>
+      <a class="btn btn--ghost" href="#como-comprar">¿Cómo comprar?</a>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" id="catalogo" aria-label="Categorías">
+  <div class="nav__in">
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar: corazón, llave…" aria-label="Buscar producto"></label>
+  </div>
+</nav>
+
+<main class="wrap" id="list"></main>
+
+<section class="how" id="como-comprar">
+  <div class="wrap">
+    <h2 class="serif">¿Cómo comprar?</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Arma tu pedido</h3><p>Toca el <strong>+</strong> en lo que te guste. Abajo verás tu lista y el total.</p></div>
+      <div class="step"><b>2</b><h3>Escríbenos al DM</h3><p>Toca <strong>Pedir por DM</strong>: tu lista se copia sola, solo la pegas en el chat de Instagram.</p></div>
+      <div class="step"><b>3</b><h3>Paga y recibe</h3><p>Pago Móvil a tasa euro, Zelle, Binance (USDT) o efectivo. Delivery o pick up.</p></div>
+    </div>
+    <p class="how__note">🎁 Pide con tiempo para que tu regalo llegue antes de Navidad</p>
+  </div>
+</section>
+
+<footer>
+  <img src="img/logo.png" alt="Golden Gifts Accessories">
+  <div>Precios en dólares (USD) · <a href="#" class="ig" style="color:var(--wn);font-weight:600">Instagram</a></div>
+</footer>
+
+<div class="bar" id="bar">
+  <div class="bar__t"><span id="barN">0 piezas</span> · <strong id="barT">$0</strong></div>
+  <button class="btn btn--ghost" id="openBag" style="background:#fff;border:0">Ver pedido</button>
+  <button class="btn btn--pk" id="dm1">Pedir por DM</button>
+</div>
+
+<div class="ov" id="ov"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><button class="sheet__x" id="x" aria-label="Cerrar">×</button><div id="sheetIn"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const IG = "itsgoldengift";
+const P = [{"id": "pulsera-corazon-circones", "n": "Pulsera corazón circones", "p": 80, "c": "Pulseras", "d": "Cierre de corazón con circones. Tallas 18 y 19 cm. La base perfecta para tus dijes."}, {"id": "pulsera-barril-brillante", "n": "Pulsera barril brillante", "p": 80, "c": "Pulseras", "d": "Cierre barril con brillos. Talla 17 cm."}, {"id": "pulsera-corazon-grande", "n": "Pulsera corazón grande", "p": 80, "c": "Pulseras", "d": "Cierre de corazón grande. Talla 18 cm."}, {"id": "pulsera-doble-barril", "n": "Pulsera doble barril brillos", "p": 95, "c": "Pulseras", "d": "Doble cierre barril con brillos. Tallas 18 y 20 cm."}, {"id": "pulsera-corazon-colgante", "n": "Pulsera corazón colgante", "p": 80, "c": "Pulseras", "d": "Con corazón colgante. Talla 18 cm."}, {"id": "pulsera-aplastada", "n": "Pulsera aplastada", "p": 80, "c": "Pulseras", "d": "Malla tejida con cierre brillante. Tallas 18 y 19 cm."}, {"id": "pulsera-balines", "n": "Pulsera balines", "p": 80, "c": "Pulseras", "d": "Cadena de balines. Tallas 18 y 19 cm."}, {"id": "pulsera-eslabones-lisa", "n": "Pulsera eslabones lisa", "p": 80, "c": "Pulseras", "d": "Eslabones lisos. Talla 18 cm."}, {"id": "pulsera-cuero-negra", "n": "Pulsera de cuero negra", "p": 60, "c": "Pulseras", "d": "Cuero trenzado negro. Talla 20 cm."}, {"id": "collar-barril-brillos", "n": "Collar barril brillos", "p": 120, "c": "Collares", "d": "Collar con cierre barril de brillos. Puedes ponerle tus dijes favoritos."}, {"id": "anillo-pave-ancho", "n": "Anillo pavé ancho", "p": 60, "c": "Anillos", "d": "Anillo ancho cubierto de circones."}, {"id": "anillo-corazon-anudado", "n": "Anillo corazón anudado", "p": 60, "c": "Anillos", "d": "Corazón anudado con brillos."}, {"id": "anillo-halo-rectangular", "n": "Anillo halo rectangular", "p": 60, "c": "Anillos", "d": "Piedra rectangular con halo de brillos."}, {"id": "anillo-corazones-tenis", "n": "Anillo corazones tenis", "p": 60, "c": "Anillos", "d": "Fila de corazones brillantes."}, {"id": "dije-rosa", "n": "Dije Rosa", "p": 45, "c": "Dijes", "d": "Dije de rosa."}, {"id": "dije-aguacate", "n": "Dije Aguacate", "p": 50, "c": "Dijes", "d": "Dije de aguacate."}, {"id": "dije-cangrejo", "n": "Dije Cangrejo", "p": 45, "c": "Dijes", "d": "Dije de cangrejo."}, {"id": "dije-manzana", "n": "Dije Manzana brillos", "p": 55, "c": "Dijes", "d": "Manzana con brillos."}, {"id": "dije-cafetera", "n": "Dije Cafetera", "p": 50, "c": "Dijes", "d": "Para las amantes del café."}, {"id": "dije-llave-corazon", "n": "Dije Llave corazón", "p": 50, "c": "Dijes", "d": "Llave con corazón."}, {"id": "dije-colibri", "n": "Dije Colibrí", "p": 55, "c": "Dijes", "d": "Colibrí colgante."}, {"id": "dije-globo-oso", "n": "Dije Globo de oso", "p": 55, "c": "Dijes", "d": "Osito con globo."}, {"id": "dije-corazon-candado", "n": "Dije Corazón candado", "p": 55, "c": "Dijes", "d": "Corazón candado con llave."}, {"id": "dije-vaso", "n": "Dije Vaso", "p": 50, "c": "Dijes", "d": "Dije de vaso."}, {"id": "dije-torre-eiffel", "n": "Dije Torre Eiffel", "p": 45, "c": "Dijes", "d": "Para las viajeras."}, {"id": "dije-maleta", "n": "Dije Maleta avión", "p": 50, "c": "Dijes", "d": "Maleta de viaje."}, {"id": "dije-sol-luna", "n": "Dije Sol y luna", "p": 45, "c": "Dijes", "d": "Sol y luna."}, {"id": "dije-luciernaga", "n": "Dije Luciérnaga", "p": 45, "c": "Dijes", "d": "Luciérnaga colgante."}, {"id": "dije-flor", "n": "Dije Flor brillante", "p": 55, "c": "Dijes", "d": "Flor con brillos."}, {"id": "dije-bombilla", "n": "Dije Bombilla", "p": 50, "c": "Dijes", "d": "Bombilla colgante."}, {"id": "dije-mano", "n": "Dije Mano", "p": 45, "c": "Dijes", "d": "Mano de Fátima colgante."}, {"id": "dije-corazon-colgante-rose", "n": "Dije Corazón colgante rosé", "p": 50, "c": "Dijes", "d": "Corazón colgante en tono rosé."}, {"id": "dije-regalo-globo", "n": "Dije Regalo globo", "p": 50, "c": "Dijes", "d": "Regalo con globo."}, {"id": "dije-spiderman", "n": "Dije Spiderman", "p": 50, "c": "Dijes", "d": "Dije colgante rojo."}, {"id": "dije-cactus", "n": "Dije Cactus", "p": 50, "c": "Dijes", "d": "Cactus."}, {"id": "dije-motocicleta", "n": "Dije Motocicleta", "p": 55, "c": "Dijes", "d": "Motocicleta."}, {"id": "dije-llave-rose", "n": "Dije Llave rosé", "p": 50, "c": "Dijes", "d": "Llave en tono rosé."}, {"id": "dije-clip-cadena", "n": "Dije Clip cadena", "p": 55, "c": "Dijes", "d": "Clip con cadena de seguridad."}, {"id": "dije-candado-rose", "n": "Dije Candado redondo rosé", "p": 45, "c": "Dijes", "d": "Candado redondo rosé."}, {"id": "dije-clips", "n": "Dije Clips (2 modelos)", "p": 45, "c": "Dijes", "d": "Clips, 2 modelos disponibles."}];
+const ORDER = ["Pulseras","Dijes","Anillos","Collares"];
+const SUB = {Pulseras:"La base perfecta para tus dijes",Dijes:"Combínalos y cuenta tu historia",Anillos:"Brillo para todos los días",Collares:"Ponle tus dijes favoritos"};
+const $ = s => document.querySelector(s);
+const money = n => "$" + n;
+const short = n => {const s=n.replace(/^(Pulsera de |Pulsera |Dije |Anillo )/,"");return s[0].toUpperCase()+s.slice(1)};
+let cat = "Todos", q = "", bag = load();
+
+function load(){try{return JSON.parse(localStorage.getItem("gg-bag")||"[]").filter(id=>P.some(p=>p.id===id))}catch(e){return[]}}
+function save(){try{localStorage.setItem("gg-bag",JSON.stringify(bag))}catch(e){}}
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+
+function tabs(){
+  const cats = ["Todos",...ORDER.filter(c=>P.some(p=>p.c===c))];
+  $("#tabs").innerHTML = cats.map(c=>{
+    const n = c==="Todos"?P.length:P.filter(p=>p.c===c).length;
+    return `<button class="tab" role="tab" aria-selected="${c===cat}" data-c="${c}">${c}<small>${n}</small></button>`}).join("");
+}
+function card(p){
+  const on = bag.includes(p.id);
+  return `<article class="card"><button class="card__img" data-open="${p.id}" aria-label="Ver ${p.n}"><img loading="lazy" src="img/${p.id}.webp" alt="${p.n}" width="700" height="700"></button>
+  <div class="card__b"><button class="card__n" data-open="${p.id}" style="text-align:left">${short(p.n)}</button>
+  <div class="card__row"><span class="price">${money(p.p)}</span><button class="add ${on?"on":""}" data-add="${p.id}" aria-label="${on?"Quitar":"Agregar"} ${p.n}">${on?"✓":"+"}</button></div></div></article>`;
+}
+function render(){
+  tabs();
+  const qq = norm(q);
+  const list = P.filter(p=>(cat==="Todos"||p.c===cat)&&(!qq||norm(p.n+" "+p.d).includes(qq)));
+  if(!list.length){$("#list").innerHTML=`<p class="empty">No encontramos “${q}”. Escríbenos por DM y te ayudamos 💕</p>`;return}
+  $("#list").innerHTML = ORDER.filter(c=>list.some(p=>p.c===c)).map(c=>{
+    const items=list.filter(p=>p.c===c);
+    return `<section class="sec" id="s-${c}"><div class="sec__h"><h2 class="serif">${c}</h2><span>${items.length} ${items.length===1?"pieza":"piezas"}</span></div><p class="sec__sub">${SUB[c]||""}</p><div class="grid">${items.map(card).join("")}</div></section>`}).join("");
+}
+function barUpd(){
+  const items = P.filter(p=>bag.includes(p.id));
+  const t = items.reduce((a,p)=>a+p.p,0);
+  $("#barN").textContent = items.length+(items.length===1?" pieza":" piezas");
+  $("#barT").textContent = money(t);
+  $("#bar").classList.toggle("show",items.length>0);
+  return {items,t};
+}
+function toggle(id){
+  bag = bag.includes(id)?bag.filter(x=>x!==id):[...bag,id];
+  save(); render(); barUpd();
+  if($("#sheet").classList.contains("show")){ const b=$("#sheetIn").dataset.view; b==="bag"?openBag():openP(b) }
+}
+function openSheet(html,view){$("#sheetIn").innerHTML=html;$("#sheetIn").dataset.view=view;$("#ov").classList.add("show");$("#sheet").classList.add("show");document.body.style.overflow="hidden"}
+function close(){$("#ov").classList.remove("show");$("#sheet").classList.remove("show");document.body.style.overflow=""}
+function openP(id){
+  const p=P.find(x=>x.id===id), on=bag.includes(id);
+  openSheet(`<div class="pd"><img src="img/${p.id}.webp" alt="${p.n}"><div class="pd__b"><span class="pd__c">${p.c}</span><h3>${p.n}</h3><span class="price">${money(p.p)}</span><p>${p.d}</p>
+  <button class="btn ${on?"btn--ghost":"btn--pk"}" data-add="${p.id}">${on?"✓ En tu pedido · quitar":"Agregar a mi pedido"}</button>
+  <button class="btn btn--ghost" data-dmone="${p.id}">Preguntar por DM</button></div></div>`,id);
+}
+function openBag(){
+  const {items,t}=barUpd();
+  if(!items.length){close();return}
+  openSheet(`<div class="bag"><h3>Tu pedido</h3><p class="bag__hint">Al tocar “Pedir por DM” copiamos esta lista para que la pegues en Instagram.</p>
+  ${items.map(p=>`<div class="li"><img src="img/${p.id}.webp" alt=""><div>${p.n}<br><span class="price">${money(p.p)}</span></div><button data-add="${p.id}" aria-label="Quitar ${p.n}">×</button></div>`).join("")}
+  <div class="tot"><span>Total</span><span class="price">${money(t)}</span></div>
+  <button class="btn btn--pk" data-dm>Pedir por DM</button></div>`,"bag");
+}
+function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2600)}
+async function dm(text){
+  try{await navigator.clipboard.writeText(text);toast("Pedido copiado ✨ pégalo en el chat")}catch(e){}
+  setTimeout(()=>{location.href="https://ig.me/m/"+IG},700);
+}
+function orderText(){
+  const {items,t}=barUpd();
+  return "¡Hola Golden Gifts! 💕 Quiero pedir:\n"+items.map(p=>"• "+p.n+" — "+money(p.p)).join("\n")+"\nTotal: "+money(t);
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-add],[data-open],[data-c],[data-dm],[data-dmone]");
+  if(!a)return;
+  if(a.dataset.add)toggle(a.dataset.add);
+  else if(a.dataset.open)openP(a.dataset.open);
+  else if(a.dataset.c){cat=a.dataset.c;render();document.getElementById("catalogo").scrollIntoView({behavior:"smooth"})}
+  else if("dm" in a.dataset)dm(orderText());
+  else if(a.dataset.dmone){const p=P.find(x=>x.id===a.dataset.dmone);dm("¡Hola Golden Gifts! 💕 Me interesa: "+p.n+" ("+money(p.p)+")")}
+});
+$("#q").addEventListener("input",e=>{q=e.target.value;render()});
+$("#openBag").onclick=openBag; $("#dm1").onclick=()=>dm(orderText());
+$("#ov").onclick=close; $("#x").onclick=close;
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+document.querySelectorAll(".ig").forEach(a=>a.href="https://instagram.com/"+IG);
+render(); barUpd();
+</script>
+</body>
+</html>
